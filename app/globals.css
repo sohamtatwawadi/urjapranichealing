@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --urja-primary: #580088;
+  --urja-primary-light: #9a5ce8;
+  --urja-gold: #ffd700;
+  --urja-magenta: #d200d2;
+  --urja-bg: #faf9fc;
+  --urja-bg-section: #f5f3f8;
+  --urja-text: #1f2937;
+  --urja-text-muted: #6b7280;
+  --urja-border: #e9e0f5;
+}
+
+body {
+  @apply bg-calm-white text-gray-800 antialiased;
+  background-color: var(--urja-bg);
+}
+
+/* Calm, mindful typography */
+h1, h2, h3, h4 {
+  @apply text-urja-900 font-medium tracking-tight;
+}
+
+a {
+  @apply text-urja-600 hover:text-urja-700 transition-colors;
+}
+
+/* Soft focus states for accessibility */
+input:focus, textarea:focus, button:focus-visible {
+  @apply outline-none ring-2 ring-urja-400/50 ring-offset-2 ring-offset-calm-white;
+}
+
+/* Logo-aligned link accent */
+a.text-urja-600:hover, a.text-urja-700:hover {
+  color: var(--urja-primary);
+}
