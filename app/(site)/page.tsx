@@ -56,6 +56,35 @@ export default function HomePage() {
             asthma to traumas, phobias, stress, addictions, depressions. We are here to help your
             body, mind and spirit. We dedicate our work to help you live a happy and healthy life.
           </p>
+          <div className="mb-6 flex flex-wrap gap-4">
+            <div className="w-full max-w-xs aspect-video rounded-lg overflow-hidden border border-calm-lavender shadow-soft">
+              <iframe
+                src="https://www.youtube.com/embed/xrQvIaxuX3s"
+                title="About Urja Pranic Healing"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                className="w-full h-full"
+              />
+            </div>
+            <div className="w-full max-w-xs aspect-video rounded-lg overflow-hidden border border-calm-lavender shadow-soft">
+              <iframe
+                src="https://www.youtube.com/embed/hRUuFXspHcc"
+                title="Urja Pranic Healing"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                className="w-full h-full"
+              />
+            </div>
+            <div className="w-full max-w-xs aspect-video rounded-lg overflow-hidden border border-calm-lavender shadow-soft">
+              <iframe
+                src="https://www.youtube.com/embed/Q_33o5x5eBA?start=129"
+                title="Urja Pranic Healing"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                className="w-full h-full"
+              />
+            </div>
+          </div>
           <Link
             href="/about"
             className="inline-flex items-center text-urja-600 font-medium hover:text-urja-700"

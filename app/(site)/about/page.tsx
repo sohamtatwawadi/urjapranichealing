@@ -9,8 +9,6 @@ export const metadata: Metadata = {
 
 const YOUTUBE_EMBED = "https://www.youtube.com/embed/GqrqF3QZsB8?start=2";
 const YOUTUBE_PAGE = "https://www.youtube.com/watch?v=GqrqF3QZsB8&t=2s";
-const YOUTUBE_EMBED_2 = "https://www.youtube.com/embed/Q_33o5x5eBA?start=128";
-const YOUTUBE_PAGE_2 = "https://www.youtube.com/watch?v=Q_33o5x5eBA&t=128s";
 
 export default function AboutPage() {
   return (
@@ -63,26 +61,6 @@ export default function AboutPage() {
               open in YouTube →
             </a>
           </p>
-          <div className="aspect-video rounded-lg overflow-hidden border border-calm-lavender shadow-calm bg-black mt-6">
-            <iframe
-              src={YOUTUBE_EMBED_2}
-              title="Pranic Healing – YouTube"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-              className="w-full h-full"
-            />
-          </div>
-          <p className="text-sm text-gray-500 text-center mt-3">
-            Watch on site or{" "}
-            <a
-              href={YOUTUBE_PAGE_2}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-urja-600 hover:text-urja-700 font-medium"
-            >
-              open in YouTube →
-            </a>
-          </p>
         </div>
       </div>
 
@@ -109,8 +87,8 @@ export default function AboutPage() {
               by conducting nurturing sessions on various healing-related topics.
             </p>
             <p className="leading-relaxed text-gray-600">
-              Seema, an avid reader, also holds a Master&apos;s degree in Mathematics – she is an
-              inspiration to many and has been spreading Pranic Healing for more than 11 years now.
+              Seema, (Msc Mathematics, B.Ed, Diploma in homeopathy), <em>Certified Pranic Healer</em> –
+              she is an inspiration to many and has been spreading Pranic Healing for more than 11 years now.
               Established in 2020, we stay in touch with our customers and provide transparent,
               ethical service with complete client satisfaction.
             </p>
